@@ -1,0 +1,6 @@
+{
+  "name": "Safe School AI",
+  "description": "Ứng dụng khảo sát và cảnh báo nguy cơ bạo lực học đường dành cho học sinh THCS, hỗ trợ nhận biết sớm, tư vấn tâm lý kịp thời và kết nối giáo viên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
